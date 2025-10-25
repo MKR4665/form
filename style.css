@@ -162,6 +162,12 @@ box-shadow: rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 5
     .container{
         width: 80%;
     }
+    .option{
+        width: 100%;
+        font-size: 8px;
+        font-weight: 50;
+    }
+   
     
 }
 
